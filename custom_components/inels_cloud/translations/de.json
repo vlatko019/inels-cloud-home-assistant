@@ -1,0 +1,36 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Mit iNELS Cloud verbinden",
+                "description": "Gib deine Zugangsdaten für iNELS Cloud ein. Sie werden im Konfigurationseintrag von Home Assistant gespeichert, damit sich die Integration automatisch erneut anmelden kann, wenn ein Aktualisierungstoken abgelehnt wird.",
+                "data": {
+                    "username": "E-Mail-Adresse oder Benutzername",
+                    "password": "Passwort"
+                }
+            },
+            "reauth_confirm": {
+                "title": "Erneut bei iNELS Cloud anmelden",
+                "description": "Gib deine Zugangsdaten für iNELS Cloud erneut ein.",
+                "data": {
+                    "username": "E-Mail-Adresse oder Benutzername",
+                    "password": "Passwort"
+                }
+            },
+            "shutter": {
+                "title": "Laufrichtung des Rollladens",
+                "description": "Lege die Laufrichtung für {shutter_name} fest. Standardmäßig ist sie umgekehrt. Dabei werden Öffnen und Schließen vertauscht und die gemeldete Position wird umgekehrt.",
+                "data": {
+                    "direction": "Richtung"
+                }
+            }
+        },
+        "error": {
+            "invalid_auth": "Ungültiger Benutzername oder falsches Passwort.",
+            "cannot_connect": "Verbindung zu iNELS Cloud fehlgeschlagen."
+        },
+        "abort": {
+            "already_configured": "Dieses iNELS-Cloud-Konto ist bereits eingerichtet."
+        }
+    }
+}
